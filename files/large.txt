@@ -1,0 +1,3 @@
+This is a large file.
+You can repeat this text multiple times.
+Node.js streams help read large files efficiently.
